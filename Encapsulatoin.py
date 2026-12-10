@@ -40,7 +40,19 @@ class department(Employee):
         self.name=input("Please enter your name :")
         self.salary=int(input("Please enter your salary :"))
         print(f"Name :{self.name},Salary :{self.salary},Department :{self.department}")
+class testing(Employee):
+    def __init__(self):
+        super().__init__()
+        self.department="Testing"
+    def testing_details(self):
+        self.name=input("Please enter your name :")
+        self.salary=int(input("Please enter your salary :"))
+        print(f"Name :{self.name},Salary :{self.salary},Department :{self.department}")
+
 
 dev=department()
 dev.welcome()
 dev.developer_details()
+test=testing()
+test.welcome()
+test.testing_details()
